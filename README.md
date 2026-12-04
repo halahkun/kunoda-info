@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo/kunoda.png" width="180">
+</p>
+
 # KUNO Documentation
 
 > ⚠️ Project Status: Community Pilot / Early Development
