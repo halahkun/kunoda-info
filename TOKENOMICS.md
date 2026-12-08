@@ -68,22 +68,28 @@ The reward is reduced by 50% every:
 262,800 blocks
 ```
 
-Approximate emission schedule:
+| Period | Block Height Range | Block Reward | Annual Emission | Cumulative Supply | Annual Inflation | Max Smartnodes (`500,000 KUNO`) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Year 1** | `1 – 262,800` | `1,860 KUNO` | `488,808,000 KUNO` | `488,808,000 KUNO` | `100.00%` (Genesis) | `977` |
+| **Year 2** | `262,801 – 525,600` | `930 KUNO` | `244,404,000 KUNO` | `733,212,000 KUNO` | `50.00%` | `1,466` |
+| **Year 3** | `525,601 – 788,400` | `465 KUNO` | `122,202,000 KUNO` | `855,414,000 KUNO` | `16.67%` | `1,710` |
+| **Year 4** | `788,401 – 1,051,200` | `232.5 KUNO` | `61,101,000 KUNO` | `916,515,000 KUNO` | `7.14%` | `1,833` |
+| **Year 5** | `1,051,201 – 1,314,000` | `116.25 KUNO` | `30,550,500 KUNO` | `947,065,500 KUNO` | `3.33%` | `1,894` |
+| **Year 6** | `1,314,001 – 1,576,800` | `58.125 KUNO` | `15,275,250 KUNO` | `962,340,750 KUNO` | `1.61%` | `1,924` |
+| **Year 7** | `1,576,801 – 1,839,600` | `29.0625 KUNO` | `7,637,625 KUNO` | `969,978,375 KUNO` | `0.79%` | `1,939` |
+| **Year 8** | `1,839,601 – 2,102,400` | `14.53125 KUNO` | `3,818,812.5 KUNO` | `973,797,187.5 KUNO` | `0.39%` | `1,947` |
+| **Year 9** | `2,102,401 – 2,365,200` | `7.265625 KUNO` | `1,909,406.25 KUNO` | `975,706,593.75 KUNO` | `0.20%` | `1,951` |
+| **Year 10+ (Tail)** | `2,365,201+` | `5 KUNO` | `1,314,000 KUNO` | `~977,020,593.75 KUNO` | `0.13%` (decreasing) | `~1,954` |
 
-| Period | Block Reward |
-|----------|-----------|
-| Year 1 | 1,860 KUNO |
-| Year 2 | 930 KUNO |
-| Year 3 | 465 KUNO |
-| Year 4 | 232.5 KUNO |
-| Year 5 | 116.25 KUNO |
-| Year 6 | 58.125 KUNO |
-| Year 7 | 29.0625 KUNO |
-| Year 8 | 14.53125 KUNO |
-| Year 9 | 7.265625 KUNO |
-| Tail Emission | 5 KUNO |
+## Emission Milestones
 
----
+```text
+Blocks per Day        : 720 blocks
+Blocks per Year       : 262,800 blocks
+Year 1 Distribution   : ~50.03% of Year 1–10 cumulative supply
+Year 5 Distribution   : ~96.93% of Year 1–10 cumulative supply
+Tail Activation Block : Block 2,365,201 (Year 10)
+```
 
 # Smartnodes
 
