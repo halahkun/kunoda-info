@@ -70,9 +70,9 @@ The KUNO network is currently operating in a limited community pilot phase. Feat
 
 This repository is planned to include:
 
-- WHITEPAPER.md
-- TOKENOMICS.md
-- LIQUIDITY_POLICY.md
-- ECONOMIC_MODEL.md
-- ROADMAP.md
-- RISK_DISCLOSURE.md
+- [WHITEPAPER.md](./WHITEPAPER.md)
+- [TOKENOMICS.md](./TOKENOMICS.md)
+- [LIQUIDITY_POLICY.md](./LIQUIDITY_POLICY.md)
+- [ECONOMIC_MODEL.md](./ECONOMIC_MODEL.md)
+- [ROADMAP.md](./ROADMAP.md)
+- [RISK_DISCLOSURE.md](./RISK_DISCLOSURE.md)
