@@ -84,8 +84,9 @@ Liquidity may develop through:
 - Utility expansion
 - Strategic partnerships
 
-The project may support liquidity initiatives when resources permit and when such actions are considered beneficial to the ecosystem.
+The project may explore initiatives intended to improve market accessibility and ecosystem participation when resources permit.
 
+Such initiatives should not be interpreted as a commitment to provide, maintain, or guarantee liquidity.
 ---
 
 # Infrastructure Sustainability
@@ -109,7 +110,7 @@ Infrastructure may change, migrate, be replaced, or be discontinued depending on
 
 # Development Fund Participation
 
-A portion of network rewards may be allocated to support project development and ecosystem initiatives.
+A portion of network rewards is allocated by network consensus rules to support development and ecosystem initiatives.
 
 Potential uses may include:
 
@@ -120,6 +121,8 @@ Potential uses may include:
 - Community initiatives
 - Exchange integration
 - Educational materials
+
+These examples are illustrative and do not create an obligation to fund or maintain any specific activity, service, or infrastructure component.
 
 Development funding does not create an obligation to maintain any specific service indefinitely.
 
@@ -173,7 +176,7 @@ The project does not consider liquidity support mechanisms to be a substitute fo
 
 ---
 
-# Transparency Commitment
+# Transparency Principles
 
 The KUNO project encourages responsible and transparent communication regarding:
 
@@ -190,6 +193,8 @@ Transparency helps participants make informed decisions while supporting trust w
 
 The KUNO project, its contributors, developers, and community participants make reasonable efforts to support ecosystem growth where possible.
 
+No statement contained in project documentation, announcements, roadmaps, policies, or community discussions should be interpreted as a promise of future development, service availability, adoption, liquidity, profitability, or market value.
+
 However, no guarantee is made regarding:
 
 - Market price
@@ -200,6 +205,16 @@ However, no guarantee is made regarding:
 - Investment outcomes
 
 Participation in the KUNO ecosystem is entirely voluntary.
+
+---
+
+# Decentralization Considerations
+
+The continued operation of the KUNO blockchain does not depend on any single contributor, developer, infrastructure provider, or organization.
+
+Individual services or infrastructure components may become unavailable, change operators, migrate to alternative providers, or be discontinued over time.
+
+Such changes do not necessarily affect the continued operation of the blockchain network itself.
 
 ---
 
